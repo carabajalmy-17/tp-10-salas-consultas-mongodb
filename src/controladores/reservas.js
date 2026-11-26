@@ -111,7 +111,7 @@ function crearControladorReservas(servicio) {
   }
   async function crearApi(req, res) {
     const reserva = await servicio.crear(req.reservaValidada);
-    res.location(`/api/reservas${reserva.id}`).status(201).json(reserva);
+    res.location(`/api/reservas/${reserva.id}`).status(201).json(reserva);
   }
   async function eliminarApi(req, res) {
     const eliminado = await servicio.eliminar(req.params.id);

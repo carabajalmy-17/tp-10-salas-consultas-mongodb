@@ -33,9 +33,7 @@ function crearServicioReservasMongo() {
       }
       filtro.sala = sala.trim();
     }
-    console.log("Filtro MongoDB:", filtro);
     const documentos = await Reserva.find(filtro).lean();
-    console.log("Reservas encontradas:", documentos);
     return documentos.map(representarReserva);
   }
   async function obtenerPorId(id) {
