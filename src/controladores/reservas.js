@@ -53,6 +53,7 @@ function crearControladorReservas(servicio) {
     }
 
     let orden = "nombre";
+    
     if (req.query.orden !== undefined) {
       orden = req.query.orden;
       if (
